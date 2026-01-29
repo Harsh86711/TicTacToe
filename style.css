@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+*{
+margin: 0;
+padding: 0;
+}
+nav ul{
+    list-style: none;
+    
+
+}
+nav{
+    background-color: rgb(84, 73, 122);
+    color: white;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+    font-size: 27px;
+    font-family: 'Roboto', sans-serif;
+}
+.gameContainer{
+    /* background-color: yellowgreen; */
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+
+}
+.container{
+     display: grid;
+     grid-template-rows: repeat(3,10vw);
+     grid-template-columns: repeat(3, 10vw);
+     font-family: 'Roboto', sans-serif;
+}
+.box{
+    border: 2px solid black;
+    font-size: 8vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.box:hover{
+    background-color: rgb(251, 225, 251);
+    cursor: pointer;
+}
+.gameInfo{
+    padding: 0 34px;
+    font-family: cursive;
+}
+.br-0{
+    border-right: 0;
+}
+.bl-0{
+    border-left: 0;
+}
+.bt-0{
+    border-top: 0;
+}
+.bb-0{
+    border-bottom: 0;
+}
